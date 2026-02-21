@@ -1,0 +1,13 @@
+.git
+.env
+.DS_Store
+airflow_settings.yaml
+__pycache__/
+.astro/
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+.dockerignore
+include/gcp-key.json
+MLOPS_PROJECT_3.egg-info/
